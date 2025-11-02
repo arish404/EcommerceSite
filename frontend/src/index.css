@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Base styles */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* Custom utility classes */
+.bg-base {
+  background-color: #FCF9EA;
+}
+
+.bg-accent {
+  background-color: #BADFDB;
+}
+
+.bg-primary {
+  background-color: #FFA4A4;
+}
+
+.bg-secondary {
+  background-color: #FFBDBD;
+}
+
+.text-primary {
+  color: #FFA4A4;
+}
+
+.hover\:bg-secondary:hover {
+  background-color: #FFBDBD;
+}
+
+.border-accent {
+  border-color: #BADFDB;
+}
